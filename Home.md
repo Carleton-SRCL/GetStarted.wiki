@@ -1,16 +1,3 @@
-**How to Use This Guide**
+Welcome to the SPOT wiki! Here you will find all the documentation you need to get started with the Spacecraft Proximity Operations Testbed. As an alumni of the facility, I sincerely hope you find this repository and wiki to be helpful as you conduct research for your Master's or PhD. Here are the sections of the wiki in it's current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
 
-This guide is intended to serve three purposes:
-
-* To be a standalone document that new researchers to the lab can read to become
-familiar with the lab. It includes a full example so the user can check their
-understanding.
-
-* To act as a quick reference for lab activities. If you are ever unsure with a
-certain procedure, quickly consult the appropriate section of this Manual for
-clarication.
-
-* To act as a full procedure manual for unfamiliar researchers to be able to perform
-experiments. See Section 3.2 for full lab procedures.
-
-Please edit this guide as you see t.
+Alexander Crain
