@@ -1,3 +1,1 @@
-Welcome to the SPOT wiki! Here you will find all the documentation you need to get started with the Spacecraft Proximity Operations Testbed. As an alumni of the facility, I sincerely hope you find this repository and wiki to be helpful as you conduct research for your Master's or PhD. Here are the sections of the wiki in it's current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
-
-Alexander Crain
+ 
